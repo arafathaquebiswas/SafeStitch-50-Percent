@@ -9,7 +9,6 @@ one Gradle build:
 | **Campus Navigator** | [`navigator/`](navigator) | An app for campus floor plans and safety equipment. A small web service ([`navigator/service/`](navigator/service)) stores the approved floor plans, the equipment register and incident reports. |
 
 - Work left for the final submission: [ROADMAP.md](ROADMAP.md)
-- Script for the YouTube demonstration: [docs/YOUTUBE-DEMO-SCRIPT.md](docs/YOUTUBE-DEMO-SCRIPT.md)
 - How AI tools were used: [AI-USE.md](AI-USE.md)
 - Campus Navigator details and the web service: [navigator/README.md](navigator/README.md)
 
@@ -211,7 +210,7 @@ app/                    SafeStitch Android app (Kotlin, Jetpack Compose, Room)
 navigator/              Campus Navigator Android app (Kotlin, Jetpack Compose, WebView)
   service/              Campus service (Python, Flask, SQLite) and its tests
 scripts/                make-demo-accounts.sh, check-no-demo-credentials.sh
-docs/                   YouTube demonstration script; demo-labels/ has QR and barcode test labels
+docs/                   demo-labels/ has QR and barcode test labels
 ROADMAP.md              Work left for the final submission, and known issues
 AI-USE.md               How AI tools were used
 ```
