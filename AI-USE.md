@@ -1,59 +1,42 @@
-# Use of AI tools
+# Use of AI Tools
 
-This file records how AI tools were used in this project, so the work can be assessed fairly.
+**Name:** Arafat Haque Biswas  
+**Student ID:** 24241325  
+**Course:** CSE489 – Mobile App Development  
+**Project:** SafeStitch  
+**Submission:** 50% Project Milestone
 
-## AI tools used for this milestone snapshot
+## How I used AI
 
-Two AI tools were used for this milestone:
+The project idea, research, feature selection and requirements came from my own ideas and understanding. I mainly used Claude Code to help me with coding, debugging and implementing the features. I also received some assistance from ChatGPT with prompts and documentation.
 
-- **ChatGPT** (OpenAI) assisted the student with planning the milestone and with reviewing the instructions
-  that the student gave to Claude Code.
-- **Claude Code**, Anthropic's coding assistant running the model **Claude Opus 5.5**, was used for the
-  implementation described below.
+I explained my requirements to Claude and gave instructions according to what I wanted to implement in my project.
 
-This repository was prepared on 5 December 2026. The student set the milestone scope and the rules for the
-work, and reviewed the changes, test results and documents before publishing. Claude Code:
+## Problems I faced
 
-- inspected the history of the full project and found no commit that matches the milestone scope
-  (see [README.md](README.md#how-this-snapshot-was-made));
-- copied the full project at commit `ae408a7` without its history, and removed or disabled the features
-  outside the milestone, which are listed in [ROADMAP.md](ROADMAP.md);
-- wrote the milestone demo data (`navigator/service/demo.py`) and the demo QR and barcode labels, updated
-  the tests, and wrote README.md, ROADMAP.md, navigator/README.md, this file and a script for the
-  demonstration video, which the student keeps outside this repository;
-- fixed a SafeStitch bug in which a second user could continue another user's unfinished inspection, and
-  added a regression test for it (`DraftOwnershipTest`);
-- built both apps, ran the unit, service and device tests, and checked the apps on an Android emulator.
+During the development of my project, I faced many problems. It was not possible to solve everything with a single prompt. Sometimes I had to give four or five prompts for the same problem, but it still did not work properly.
 
-No other AI tool was used for this milestone.
+Some of the problems I faced were:
 
-## Commits and repository access
+- Offline functionality was not working properly.
+- Live location was not showing the correct position.
+- Indoor navigation and location tracking were not working as expected.
+- QR scanning was working, but some related features needed improvement.
+- Sometimes fixing one problem created another problem.
+- Sometimes Claude reached its usage limit before solving the problem.
 
-All commits in this repository were made from the student's own GitHub account.
+I had to test the features repeatedly and explain the same problems to Claude in different ways. Sometimes I spent a lot of time trying to fix a single feature.
 
-- The first commit (`8441845`), which publishes the snapshot, ends with
-  `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`, because Claude Code prepared the changes.
-  GitHub links that email address to its `claude` account, so it shows Claude as a co-author of that
-  commit.
-- Later commits, such as the documentation update that added this section, were also prepared with
-  Claude Code. They have no co-author line, and this file is the record of that assistance.
+## Current progress
 
-Using an AI tool does not give it any access to the repository. A co-author line is only text in a commit
-message. No AI account, bot or GitHub App was added as a collaborator or given access to this repository.
+For my 50% submission, I focused on completing the basic functionalities of my project. I tested the features on an Android emulator, but some functionalities still need improvement.
 
-## AI use in the full project's history
+The live location and offline functionality are still not working exactly as I expected, even after giving several prompts to Claude.
 
-The full project ([SafeStitch-project](https://github.com/arafathaquebiswas/SafeStitch-project)) records
-earlier AI assistance in its commits. That history was not changed:
+I hope the basic functionalities of my current 50% submission will work properly. Before my final submission, I will try to solve the remaining problems, complete the advanced features and finish the integration of the existing modules into one application.
 
-| Commit | Date | Record of AI use |
-|---|---|---|
-| `bb86d53` | 9 Nov 2026 | "Initial commit: SafeStitch native Android inspection app". Ends with `Co-Authored-By: Claude Opus 5.5`. |
-| `65c2e82`, `bd02923`, `0313af9` | 15 Nov 2026 | Named "Agent host session … checkpoint" and "turn 1", which shows they were recorded during an AI coding-agent session. |
-| `10156aa` | 1 Dec 2026 | Checkpoint of the Campus Navigator before the AI features were removed. Ends with `Co-Authored-By: Claude Opus 5.5`. |
+## My contribution
 
-## AI inside the apps
+The project concept, research, requirements and feature selection were based on my own ideas. I used Claude as a coding assistant to implement them.
 
-Neither milestone app contains an AI feature or connects to an AI service. An earlier version of the full
-project had AI features based on Google Gemini. They were removed on 1 December 2026, and the state before
-the removal is kept under the tag `checkpoint/before-gemini-removal` in the full project.
+Throughout the development process, I provided instructions, tested the features, identified problems and requested changes. AI did not always provide the results I expected, so I had to spend considerable time checking and improving the project.
