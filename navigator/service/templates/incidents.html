@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h1>Incidents</h1><ul class="records">{% for n in items %}<li><a href="/incidents/{{ n.id }}">{{ n.location }}</a><span>{{ n.status }} · {{ n.urgency }} · {{ n.school }} · <time datetime="{{ n.created }}">{{ n.created|local_time }}</time></span></li>{% else %}<li>No incidents reported yet.</li>{% endfor %}</ul>{% endblock %}

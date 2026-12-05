@@ -1,0 +1,33 @@
+package com.safestitch.app.ui.navigation
+
+import kotlinx.serialization.Serializable
+
+// Bottom-bar destinations
+@Serializable data object DashboardRoute
+@Serializable data object InspectRoute
+@Serializable data class HistoryRoute(val equipmentCode: String = "")
+
+@Serializable data object ScanRoute
+
+/** [code] is set when an unknown QR code was scanned; [checkpointId] > 0 edits existing equipment. */
+@Serializable data class CheckpointFormRoute(val code: String? = null, val checkpointId: Long = -1L)
+
+@Serializable data class InspectionRoute(val inspectionId: Long)
+
+/** [itemId] <= 0 means a general photo for the inspection. */
+@Serializable data class PhotoCaptureRoute(val inspectionId: Long, val itemId: Long = -1L)
+
+/** The result of a completed inspection. */
+@Serializable data class ReportRoute(val inspectionId: Long)
+@Serializable data object SettingsRoute
+
+// Admin
+@Serializable data object AdminRoute
+@Serializable data object UsersRoute
+
+/** One level of the location hierarchy: 0 factories, 1 buildings, 2 floors, 3 areas. */
+@Serializable data class LocationsRoute(val level: Int = 0, val parentId: Long = -1L, val title: String = "Factories")
+
+@Serializable data class HazardReportRoute(val checkpointCode: String = "")
+@Serializable data object HazardListRoute
+@Serializable data class HazardDetailRoute(val hazardId: Long)

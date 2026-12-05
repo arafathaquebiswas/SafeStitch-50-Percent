@@ -1,0 +1,24 @@
+# Gradle / Android Studio
+.gradle/
+.kotlin/
+build/
+/local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+
+# Build outputs (kept for direct preview downloads)
+
+# Signing material must never be committed (it lives in ~/.android-keystores/safestitch/)
+*.jks
+*.keystore
+*.p12
+*.pem
+signing.properties
+keystore.properties
+
+# Debug-only demo account passwords (scripts/make-demo-accounts.sh). Never commit.
+demo-accounts.local.properties
+# Built APK/AAB copies (a debug APK carries the demo account passwords)
+deliverables/
