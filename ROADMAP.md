@@ -1,85 +1,107 @@
-# Roadmap: from the 50% milestone to the final submission
+# Roadmap for Final Submission
 
-This file lists what is left after the 50% milestone. Most of these features already exist in the full
-project ([SafeStitch-project](https://github.com/arafathaquebiswas/SafeStitch-project)). They were taken out of
-this snapshot to keep it within the milestone scope, and they will be finished, tested and documented for the
-final submission. What the milestone includes is described in [README.md](README.md).
+**Name:** Arafat Haque Biswas  
+**Student ID:** 24241325  
+**Course:** CSE489 – Mobile App Development  
+**Project:** SafeStitch
 
-## SafeStitch
+For my 50% submission, I focused on the basic features of my project. Some advanced features have already been developed in the full project, but they still need improvements and proper testing.
 
-### Inspections and follow-up
+My plan for the final submission is to complete the remaining features, fix the existing problems and make the application more stable and easier to use.
 
-- **Corrective actions.** Each failed checklist item becomes exactly one corrective action, with a
-  responsible person, a priority and a due date. It moves Open → In progress → Resolved → Verified, with an
-  after-fix photo. The milestone records the failure and its note only.
-- **Hazard follow-up.** Admins and inspectors assign a hazard report to a responsible person with an urgency
-  and a due date. That person marks it fixed with a photo, and an admin verifies it, sends it back or
-  dismisses it. In the milestone a hazard report is sent and viewed, but its status does not change.
-- **Captured inspections.** Quick inspections from a single camera photo, linked to equipment, with status
-  tags, a filtered list and a PDF export.
+## 1. Safety inspection and hazard management
 
-### Reports and labels
+- Add corrective actions when equipment fails an inspection.
+- Assign safety problems to a responsible person with a priority and deadline.
+- Allow users to upload photos after fixing a reported problem.
+- Allow admins to verify whether a problem has been fixed properly.
+- Improve photo-based inspections and inspection history.
+- Add filtering options to find previous inspection records easily.
 
-- **PDF inspection reports**, with company branding (name, logo and footer), and sharing from the phone.
-- **QR label sheets.** Admins print a PDF sheet of QR labels for the equipment.
+## 2. PDF reports and QR codes
 
-### Administration
+- Generate PDF reports for completed inspections.
+- Add company names, logos and other necessary information to the reports.
+- Allow users to download and share inspection reports.
+- Generate printable QR code sheets for registered equipment.
 
-- **Checklist editor.** Add, edit, reorder or switch off checklist questions per equipment type, mark photos
-  as required, and import or export the questions as JSON. The milestone uses the built-in checklists.
-- **Optional sync.** Upload inspections and corrective actions to a server when the phone is online. The
-  milestone app has no internet permission.
-- **Read-only SQL database viewer** for admins: tables, schemas, row counts and `SELECT` queries.
+The QR scanning feature is currently working, but I want to improve the related features and test them more before the final submission.
 
-### Release
+## 3. Admin features
 
-- Signed release build and Google Play internal testing. The milestone provides debug APKs and an unsigned
-  release APK.
+- Allow admins to add, edit and remove inspection checklist questions.
+- Add options to import and export checklists.
+- Improve database management.
+- Add a read-only database viewer for admins.
+- Add optional online synchronization without affecting the offline functionality.
 
-## Campus Navigator
+## 4. Navigation and live location
 
-### Navigation
+This is one of the most challenging parts of my project. I have already spent a lot of time trying to make these features work properly.
 
-- **Walking routes** between rooms along corridors, drawn on the floor plan.
-- **Emergency guidance**: the route from the user's position to the nearest fire exit or assembly point.
-- **Live location** on the floor, from the phone's location and step counting.
-- **Floor alignment**: drawing scale and north direction, so routes and live location match the building.
+My remaining plans are:
 
-### Floor plans
+- Show walking routes between different rooms.
+- Show emergency routes to the nearest fire exit or assembly point.
+- Improve live location and indoor positioning.
+- Use phone sensors and step counting to improve location accuracy.
+- Improve floor plan alignment, direction and distance calculation.
 
-- **Full floor-plan editor**: corridors as well as markers. The milestone editor places, renames and removes
-  markers only.
-- **Import on the phone**: open a PDF page or a photo of an evacuation plan in the app.
-- **Change requests**: a Platform Admin can request changes with a note, and the submitter resubmits. The
-  milestone has Approve and Reject only.
-- **Suggestions from normal users**, which the Institution Administrator forwards for approval.
-- **Request history**: who submitted, reviewed and resubmitted each floor plan. Also the original blueprint
-  PDF download and replacing the drawing of a pending request.
+The live location feature is still not working as I expected. I need to spend more time on this part before my final submission.
 
-### Safety work
+## 5. Floor plan management
 
-- **Equipment inspections** with checklists, and equipment manuals and instructions.
-- **Repair assignment**: a responsible person, a deadline and repair photos for each incident. The milestone
-  records status changes with a note.
-- **Report reference as a PDF**, so the reporter can save or share it.
-- **Staff dashboard**: open issues, overdue repairs, equipment that expires within 30 days, and a search of
-  incident and inspection history.
+- Improve the floor plan editor.
+- Allow users to import floor plans from PDF files or images.
+- Add options to create and edit corridors.
+- Allow administrators to request changes before approving a floor plan.
+- Allow normal users to submit suggestions.
+- Maintain the history of floor plan submissions, changes and approvals.
+- Allow administrators to download original floor plans.
 
-### Service
+## 6. Equipment and incident management
 
-- Deployment on a server with HTTPS, so phones can use it away from the development Mac.
+- Add more detailed equipment inspections.
+- Add equipment manuals and safety instructions.
+- Assign repair work to a responsible person.
+- Set deadlines for reported problems.
+- Allow users to save incident report references as PDF files.
+- Improve the staff dashboard.
+- Show pending problems, overdue repairs and equipment expiry dates.
+- Add search options for previous incidents and inspections.
 
-## Known issues
+## 7. Offline functionality and server connection
 
-- **Campus Navigator: plain `http` only to the development Mac.** Debug builds accept `http` only for
-  `10.0.2.2`, `127.0.0.1` and `localhost`. A phone that is not connected by USB needs the service on HTTPS
-  (see Service above).
+I faced several problems with offline functionality during development. Some features worked properly, while others still needed a server connection.
 
-## Fixed in this milestone
+For the final submission, I want to:
 
-- **SafeStitch: an unfinished inspection could be continued by a different user.** If one user left an
-  inspection unfinished and another user on the same phone opened the same equipment, the app resumed the
-  first user's draft, which stayed recorded under the first user. Now each person continues only their own
-  unfinished inspection; someone else's draft opened from History shows who started it and cannot be edited.
-  `DraftOwnershipTest` and `InspectionRepositoryTest` check this. The full project still has the bug and will
-  get the same fix.
+- Improve offline functionality as much as possible.
+- Make sure locally saved data is not lost.
+- Improve the connection between the application and the backend.
+- Deploy the backend on a server using HTTPS.
+- Allow users to access server-dependent features without connecting their phones to my MacBook.
+
+## 8. Application integration and final release
+
+- Complete the integration of the existing functional modules into one application.
+- Provide one installable APK.
+- Improve the overall user interface.
+- Test all user roles and their permissions.
+- Test the application on physical Android devices.
+- Prepare a signed release APK.
+- Prepare for Google Play internal testing.
+
+## 9. Problems already fixed
+
+During development, I found a problem where one user could continue an unfinished inspection that belonged to another user.
+
+This problem has been fixed in the current milestone. Now users can only continue their own unfinished inspections. They can view another user's inspection from the history when permitted, but they cannot edit that user's unfinished inspection.
+
+Tests were also added to check whether this functionality works correctly. The same fix still needs to be applied to the full project.
+
+## Final goal
+
+My main goal is to complete a functional safety management application that can be used in industrial and institutional environments.
+
+There are still some problems with live location, navigation and offline functionality. I hope to solve these problems before the final submission and make the application more reliable through further development and testing.
